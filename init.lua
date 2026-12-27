@@ -1,3 +1,6 @@
+-- .journal and .ledger are already detected as "ledger"
+vim.filetype.add({ extension = { hledger = "ledger" } })
+
 -- Plugin manager
 require("config.lazy")
 
